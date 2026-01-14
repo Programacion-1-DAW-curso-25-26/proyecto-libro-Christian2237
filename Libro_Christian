@@ -1,0 +1,53 @@
+import java.util.ArrayList;
+
+public class Libro {
+    private String nombre;
+    private String autor;
+    private int numPaginas;
+    private int valoracion;
+    private ArrayList<String> libros = new ArrayList<>();
+
+    public Libro(String nombre, String autor, int numPaginas, int valoracion) {
+        this.nombre = nombre;
+        this.autor = autor;
+        this.numPaginas = numPaginas;
+        this.valoracion = valoracion;
+    }
+
+    public String getNombre() {
+        return nombre;
+    }
+
+    public void setNombre(String nombre) {
+        this.nombre = nombre;
+    }
+
+    public String getAutor() {
+        return autor;
+    }
+
+    public void setAutor(String autor) {
+        this.autor = autor;
+    }
+
+    public int getNumPaginas() {
+        return numPaginas;
+    }
+
+    public void setNumPaginas(int numPaginas) {
+        this.numPaginas = numPaginas;
+    }
+
+    public int getValoracion() {
+        return valoracion;
+    }
+
+    public void setValoracion(int valoracion) {
+        this.valoracion = valoracion;
+    }
+    public void mostrarInfo() {
+        for (String Libro : libros) {
+            System.out.println(getNombre() + getNumPaginas() + getAutor() + getValoracion());
+        }
+    }
+}
